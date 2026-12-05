@@ -1353,6 +1353,11 @@
       "0.1.0"
     ],
     [
+      "light-glass-v1",
+      "look = glass and the palette's text is darker than its background (the look's own colours under any it leaves out).",
+      "0.4.0"
+    ],
+    [
       "localized-text-v1",
       "The definition carries localized (words by locale); a host token, never sent to a screen.",
       "0.2.0"

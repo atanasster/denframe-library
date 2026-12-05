@@ -42,6 +42,11 @@ LIBRARY_PROVENANCE_CAPABILITY: Final[str] = "library-provenance-v1"
 #: A definition's optional words in other languages (D33, `localized_text.py`). A host token:
 #: the words are the Library's and never reach a screen.
 LOCALIZED_TEXT_CAPABILITY: Final[str] = "localized-text-v1"
+#: Glass panels tinted from the palette itself (`themes.is_light_glass`): a light palette on
+#: the Glass look draws frosted light panels with dark ink. A host or receiver without it tints
+#: every Glass panel the look's own navy, where that ink cannot read, so a light Glass palette
+#: is refused there rather than drawn. A dark palette needs nothing: it reads on navy glass.
+LIGHT_GLASS_CAPABILITY: Final[str] = "light-glass-v1"
 
 LAYOUT_CAPABILITY: Final[dict[str, str]] = {
     "auto": "responsive-layout-v1",
