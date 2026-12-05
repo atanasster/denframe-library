@@ -1097,6 +1097,234 @@
     }
   },
   {
+    "slug": "bordeaux",
+    "id": "denframe/theme-bordeaux",
+    "version": "1.0.0",
+    "distribution": "library",
+    "mood": "Frosted · wine-dark · warm",
+    "description": "Frosted blush glass over a soft rose glow, near-black type and a deep wine accent for the numbers that matter.",
+    "definition": {
+      "kind": "theme",
+      "name": "Bordeaux",
+      "look": "glass",
+      "appearance": {
+        "layout": "columns",
+        "background": "aurora",
+        "font": "theme",
+        "spacing": "standard",
+        "tokens": {
+          "background": "#efdedb",
+          "surface": "#faf3f1",
+          "captionSurface": "#efdedb",
+          "text": "#1e1014",
+          "mutedText": "#4a3138",
+          "accent": "#5e1229",
+          "accentText": "#ffffff",
+          "border": "#8c6f75",
+          "positive": "#1f6e3a",
+          "negative": "#9e1f2e"
+        }
+      },
+      "localized": {
+        "bg": {
+          "name": "Бордо",
+          "mood": "Матово · винено · топло",
+          "description": "Матово розово стъкло над мек розов отблясък, почти черен шрифт и наситен винен акцент за важните числа."
+        }
+      }
+    }
+  },
+  {
+    "slug": "oxblood",
+    "id": "denframe/theme-oxblood",
+    "version": "1.0.0",
+    "distribution": "library",
+    "mood": "Lacquered · deep · lamplit",
+    "description": "Oxblood lacquer cards on near-black, warm ivory type and a rose-gold accent, square and crisp.",
+    "definition": {
+      "kind": "theme",
+      "name": "Oxblood",
+      "look": "ink",
+      "appearance": {
+        "layout": "flow",
+        "background": "solid",
+        "font": "theme",
+        "spacing": "standard",
+        "tokens": {
+          "background": "#1a0c10",
+          "surface": "#2c1419",
+          "captionSurface": "#1a0c10",
+          "text": "#fbf1ec",
+          "mutedText": "#dcc2bf",
+          "accent": "#f0b9a2",
+          "accentText": "#2a1015",
+          "border": "#8a6266",
+          "positive": "#6fd394",
+          "negative": "#ff9a9a"
+        }
+      },
+      "localized": {
+        "bg": {
+          "name": "Тъмночервено",
+          "mood": "Лакирано · дълбоко · уютно",
+          "description": "Тъмночервени лакирани карти върху почти черен фон, топъл шрифт в цвят слонова кост и розовозлатист акцент, квадратни и чисти."
+        }
+      }
+    }
+  },
+  {
+    "slug": "damson",
+    "id": "denframe/theme-damson",
+    "version": "1.0.0",
+    "distribution": "library",
+    "mood": "Berry · velvet · glowing",
+    "description": "Violet-plum glass over a berry aurora, with orchid light for the vital numbers. Deep and soft for the evening.",
+    "definition": {
+      "kind": "theme",
+      "name": "Damson",
+      "look": "glass",
+      "appearance": {
+        "layout": "columns",
+        "background": "aurora",
+        "font": "theme",
+        "spacing": "standard",
+        "tokens": {
+          "background": "#1b1020",
+          "surface": "#2b1a31",
+          "captionSurface": "#1b1020",
+          "text": "#f8eef8",
+          "mutedText": "#d6c3d8",
+          "accent": "#e9b6ee",
+          "accentText": "#24122a",
+          "border": "#82688a",
+          "positive": "#6fd394",
+          "negative": "#ff9aa8"
+        }
+      },
+      "localized": {
+        "bg": {
+          "name": "Слива",
+          "mood": "Горски плод · кадифе · сияние",
+          "description": "Виолетово-сливово стъкло над сияние в цвят на горски плодове и орхидеена светлина за важните числа. Дълбоко и меко за вечерта."
+        }
+      }
+    }
+  },
+  {
+    "slug": "peacock",
+    "id": "denframe/theme-peacock",
+    "version": "1.0.0",
+    "distribution": "library",
+    "mood": "Jewel · brass · calm",
+    "description": "Deep peacock teal cards with brass numerals and a faint leaf texture, like a library lamp on green lacquer.",
+    "definition": {
+      "kind": "theme",
+      "name": "Peacock",
+      "look": "botanical",
+      "appearance": {
+        "layout": "flow",
+        "background": "canopy",
+        "font": "theme",
+        "spacing": "standard",
+        "tokens": {
+          "background": "#0b2226",
+          "surface": "#123338",
+          "captionSurface": "#0b2226",
+          "text": "#f2f7f3",
+          "mutedText": "#bfd3cf",
+          "accent": "#e8c27a",
+          "accentText": "#1d1a0e",
+          "border": "#5f8580",
+          "positive": "#6fd394",
+          "negative": "#ff9a9a"
+        }
+      },
+      "localized": {
+        "bg": {
+          "name": "Паун",
+          "mood": "Скъпоценно · месинг · спокойно",
+          "description": "Дълбоки паунови тюркоазени карти с месингови цифри и лека текстура на листа, като библиотечна лампа върху зелен лак."
+        }
+      }
+    }
+  },
+  {
+    "slug": "sapphire",
+    "id": "denframe/theme-sapphire",
+    "version": "1.0.0",
+    "distribution": "library",
+    "mood": "Midnight · editorial · rosy",
+    "description": "Midnight sapphire with crisp editorial type and a wine-rose accent: navy and burgundy, the classic pairing.",
+    "definition": {
+      "kind": "theme",
+      "name": "Sapphire",
+      "look": "modern",
+      "appearance": {
+        "layout": "flow",
+        "background": "solid",
+        "font": "theme",
+        "spacing": "standard",
+        "tokens": {
+          "background": "#0e1630",
+          "surface": "#18234a",
+          "captionSurface": "#0e1630",
+          "text": "#f4f5fb",
+          "mutedText": "#c4cae6",
+          "accent": "#f2a3b4",
+          "accentText": "#2a0f18",
+          "border": "#6b76a6",
+          "positive": "#6fd394",
+          "negative": "#ff9aa8"
+        }
+      },
+      "localized": {
+        "bg": {
+          "name": "Сапфир",
+          "mood": "Среднощно · редакционно · розово",
+          "description": "Среднощен сапфир с ясен редакционен шрифт и винено-розов акцент: тъмносиньо и бордо, класическата двойка."
+        }
+      }
+    }
+  },
+  {
+    "slug": "cocoa",
+    "id": "denframe/theme-cocoa",
+    "version": "1.0.0",
+    "distribution": "library",
+    "mood": "Chocolate · mint · cosy",
+    "description": "Chocolate-brown linen with softly lit cards, cream type and a cool mint accent, warm as a kitchen after dark.",
+    "definition": {
+      "kind": "theme",
+      "name": "Cocoa",
+      "look": "linen",
+      "appearance": {
+        "layout": "auto",
+        "background": "solid",
+        "font": "theme",
+        "spacing": "standard",
+        "tokens": {
+          "background": "#2a1e15",
+          "surface": "#3b2b1f",
+          "captionSurface": "#2a1e15",
+          "text": "#f7eee6",
+          "mutedText": "#dccbbd",
+          "accent": "#9fd1c4",
+          "accentText": "#10241f",
+          "border": "#8f7866",
+          "positive": "#7fd69b",
+          "negative": "#ff9e94"
+        }
+      },
+      "localized": {
+        "bg": {
+          "name": "Какао",
+          "mood": "Шоколад · мента · уютно",
+          "description": "Шоколадовокафяв лен с меко осветени карти, кремав шрифт и хладен ментов акцент, топъл като кухня вечер."
+        }
+      }
+    }
+  },
+  {
     "slug": "big-hour",
     "id": "denframe/big-hour",
     "version": "1.0.0",

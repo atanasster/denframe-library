@@ -247,5 +247,13 @@
       "picture-text-valid",
       "picture-text-missing-capability"
     ]
+  },
+  {
+    "schema_sha256": "725ee0a72939404bbbcc3498aff466835bae81cac762e5567e498e12d2f2d2d3",
+    "introduced": [
+      "light-glass-valid",
+      "light-glass-missing-capability",
+      "dark-glass-valid"
+    ]
   }
 ]

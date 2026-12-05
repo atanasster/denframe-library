@@ -1747,6 +1747,47 @@
    "trust": "not checked"
   }
  },
+ "light-glass-valid": {
+  "recommendation": "recommend approve",
+  "findings": [],
+  "layers": {
+   "archive": "pass",
+   "json": "pass",
+   "schema": "pass",
+   "capabilities": "pass",
+   "contrast": "pass",
+   "media": "not applicable",
+   "trust": "not checked"
+  }
+ },
+ "light-glass-missing-capability": {
+  "recommendation": "changes requested",
+  "findings": [],
+  "layers": {
+   "archive": "pass",
+   "json": "pass",
+   "schema": "pass",
+   "capabilities": "fail",
+   "contrast": "not checked",
+   "media": "not checked",
+   "trust": "not checked"
+  }
+ },
+ "dark-glass-valid": {
+  "recommendation": "changes requested",
+  "findings": [
+   "DES-NOT-DISTINCT"
+  ],
+  "layers": {
+   "archive": "pass",
+   "json": "pass",
+   "schema": "pass",
+   "capabilities": "pass",
+   "contrast": "pass",
+   "media": "not applicable",
+   "trust": "not checked"
+  }
+ },
  "localized-valid": {
   "recommendation": "changes requested",
   "findings": [

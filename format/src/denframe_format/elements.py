@@ -31,6 +31,7 @@ from .capabilities import (
     LAYOUT_ARRANGEMENT_CAPABILITY,
     LAYOUT_CAPABILITY,
     LAYOUT_SETUP_CAPABILITY,
+    LIGHT_GLASS_CAPABILITY,
     OVERLAY_LAYOUT_CAPABILITY,
     OVERLAY_PLACEMENT_CAPABILITY,
     PICTURE_FILL_CAPABILITY,
@@ -76,7 +77,7 @@ from .encoding import strict_json as strict_json
 from .layout_arrangement import LayoutArrangement, LayoutPurpose
 from .localized_text import LOCALIZED_TEXT_CAPABILITY, Localized
 from .pack_contracts import CardBlockSettings
-from .themes import validate_palette
+from .themes import is_light_glass, validate_palette
 from .vocabulary import (
     BackgroundDim,
     BackgroundKind,
@@ -532,6 +533,11 @@ def read_package(data: bytes) -> tuple[Manifest, Definition]:
             ):
                 raise ValueError(f"Localized words require {LOCALIZED_TEXT_CAPABILITY} capability")
             if (
+                is_light_glass(definition.look, definition.appearance.tokens)
+                and LIGHT_GLASS_CAPABILITY not in manifest.required_capabilities
+            ):
+                raise ValueError(f"A light Glass palette requires {LIGHT_GLASS_CAPABILITY}")
+            if (
                 _requires_setup(definition)
                 and LAYOUT_SETUP_CAPABILITY not in manifest.required_capabilities
             ):
@@ -697,6 +703,11 @@ def required_capabilities(definition: Definition) -> list[str]:
         *(
             [BLOCK_OVERRIDES_CAPABILITY]
             if any(_block_carries_overrides(block) for block in definition.blocks)
+            else []
+        ),
+        *(
+            [LIGHT_GLASS_CAPABILITY]
+            if is_light_glass(definition.look, definition.appearance.tokens)
             else []
         ),
         *([LOCALIZED_TEXT_CAPABILITY] if definition.localized is not None else []),

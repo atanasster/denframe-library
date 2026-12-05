@@ -3,7 +3,13 @@
 import json
 from importlib.resources import files
 
-from .palette_contrast import STORED_PAIRS, PaletteContrastError, PaletteVerdict, palette_verdict
+from .palette_contrast import (
+    STORED_PAIRS,
+    PaletteContrastError,
+    PaletteVerdict,
+    luminance,
+    palette_verdict,
+)
 
 BUILTIN_THEMES = json.loads(
     files("denframe_format").joinpath("data/themes.json").read_text(encoding="utf-8")
@@ -13,6 +19,15 @@ BUILTIN_THEMES = json.loads(
 def look_palette(look: str, tokens: dict[str, str]) -> dict[str, str]:
     """A look's own tokens with an authored override merged over them."""
     return {**next(item["tokens"] for item in BUILTIN_THEMES if item["look"] == look), **tokens}
+
+
+def is_light_glass(look: str, tokens: dict[str, str]) -> bool:
+    """Whether a palette asks Glass for light panels: dark text on a light background. A host
+    before `light-glass-v1` tints every Glass panel navy, under which that text cannot read."""
+    if look != "glass":
+        return False
+    palette = look_palette(look, tokens)
+    return luminance(palette["text"]) < luminance(palette["background"])
 
 
 def palette_verdict_for(look: str, tokens: dict[str, str]) -> PaletteVerdict | None:
