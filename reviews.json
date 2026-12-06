@@ -1328,20 +1328,20 @@
       "archive_sha256": "e03eb98edf05da54ff57d497a5663c71af554ba537492d79e4606ffe2d478ba5",
       "source_sha256": "0990a619c532f169a3038765db769698689798b81dda839846001593638666d6",
       "submitter_handle": "denframe",
-      "reviewer": null,
+      "reviewer": "atanasster",
       "reviewed_at": "2026-12-05",
       "statuses": {
         "identity": "pass",
         "structure": "pass",
         "security": "pass",
-        "design": "pending",
-        "content": "pending",
+        "design": "pass",
+        "content": "pass",
         "licence": "pass",
         "listening": "not-applicable",
-        "fluent": "pending"
+        "fluent": "pass"
       },
-      "verdict": "preview",
-      "notes": "Maintainer-authored look (rich themes, 5 December 2026): validated, rebuilt and contrast-checked by the tools, the whole palette gate with the picture scrim included. Design, content and the Bulgarian (fluent) reading await the owner."
+      "verdict": "approved",
+      "notes": "Owner review (atanasster, 5 December 2026, in chat) of the exact archive and its previews: approved. Identity, structure, security, design, content, licence and the copy, the Bulgarian included (fluent), pass; listening is not applicable (silent). Distribution unchanged. Earlier: Maintainer-authored look (rich themes, 5 December 2026): validated, rebuilt and contrast-checked by the tools, the whole palette gate with the picture scrim included. Design, content and the Bulgarian (fluent) reading await the owner."
     },
     {
       "id": "denframe/theme-oxblood",
@@ -1350,20 +1350,20 @@
       "archive_sha256": "581392b19cbafcc2db1ab4886467a77b47cbb54e5376908ab62df1df21a10255",
       "source_sha256": "aedf8f22356f1caca4d5aa65e2188af6505c1ec9c1560ee1d91673b5172b255b",
       "submitter_handle": "denframe",
-      "reviewer": null,
+      "reviewer": "atanasster",
       "reviewed_at": "2026-12-05",
       "statuses": {
         "identity": "pass",
         "structure": "pass",
         "security": "pass",
-        "design": "pending",
-        "content": "pending",
+        "design": "pass",
+        "content": "pass",
         "licence": "pass",
         "listening": "not-applicable",
-        "fluent": "pending"
+        "fluent": "pass"
       },
-      "verdict": "preview",
-      "notes": "Maintainer-authored look (rich themes, 5 December 2026): validated, rebuilt and contrast-checked by the tools, the whole palette gate with the picture scrim included. Design, content and the Bulgarian (fluent) reading await the owner."
+      "verdict": "approved",
+      "notes": "Owner review (atanasster, 5 December 2026, in chat) of the exact archive and its previews: approved. Identity, structure, security, design, content, licence and the copy, the Bulgarian included (fluent), pass; listening is not applicable (silent). Distribution unchanged. Earlier: Maintainer-authored look (rich themes, 5 December 2026): validated, rebuilt and contrast-checked by the tools, the whole palette gate with the picture scrim included. Design, content and the Bulgarian (fluent) reading await the owner."
     },
     {
       "id": "denframe/theme-damson",
@@ -1372,20 +1372,20 @@
       "archive_sha256": "6b184cf2e2ba74f5db7647dc67df123a08c8ee85628d34557bfb4e7f7fb9add3",
       "source_sha256": "eeb53b56da6d33511d86a1a4b59ad3691b570cb365cc5422099127445d305ed4",
       "submitter_handle": "denframe",
-      "reviewer": null,
+      "reviewer": "atanasster",
       "reviewed_at": "2026-12-05",
       "statuses": {
         "identity": "pass",
         "structure": "pass",
         "security": "pass",
-        "design": "pending",
-        "content": "pending",
+        "design": "pass",
+        "content": "pass",
         "licence": "pass",
         "listening": "not-applicable",
-        "fluent": "pending"
+        "fluent": "pass"
       },
-      "verdict": "preview",
-      "notes": "Maintainer-authored look (rich themes, 5 December 2026): validated, rebuilt and contrast-checked by the tools, the whole palette gate with the picture scrim included. Design, content and the Bulgarian (fluent) reading await the owner."
+      "verdict": "approved",
+      "notes": "Owner review (atanasster, 5 December 2026, in chat) of the exact archive and its previews: approved. Identity, structure, security, design, content, licence and the copy, the Bulgarian included (fluent), pass; listening is not applicable (silent). Distribution unchanged. Earlier: Maintainer-authored look (rich themes, 5 December 2026): validated, rebuilt and contrast-checked by the tools, the whole palette gate with the picture scrim included. Design, content and the Bulgarian (fluent) reading await the owner."
     },
     {
       "id": "denframe/theme-peacock",
@@ -1394,20 +1394,20 @@
       "archive_sha256": "b29419f6e67e96c995fe436e96657c01becd38db5bbf41ca228de2e7fea4b655",
       "source_sha256": "cd52d7795509fdf8515f5e52f79501b2be98606f2733ed1ec1eadcc038c7d1c2",
       "submitter_handle": "denframe",
-      "reviewer": null,
+      "reviewer": "atanasster",
       "reviewed_at": "2026-12-05",
       "statuses": {
         "identity": "pass",
         "structure": "pass",
         "security": "pass",
-        "design": "pending",
-        "content": "pending",
+        "design": "pass",
+        "content": "pass",
         "licence": "pass",
         "listening": "not-applicable",
-        "fluent": "pending"
+        "fluent": "pass"
       },
-      "verdict": "preview",
-      "notes": "Maintainer-authored look (rich themes, 5 December 2026): validated, rebuilt and contrast-checked by the tools, the whole palette gate with the picture scrim included. Design, content and the Bulgarian (fluent) reading await the owner."
+      "verdict": "approved",
+      "notes": "Owner review (atanasster, 5 December 2026, in chat) of the exact archive and its previews: approved. Identity, structure, security, design, content, licence and the copy, the Bulgarian included (fluent), pass; listening is not applicable (silent). Distribution unchanged. Earlier: Maintainer-authored look (rich themes, 5 December 2026): validated, rebuilt and contrast-checked by the tools, the whole palette gate with the picture scrim included. Design, content and the Bulgarian (fluent) reading await the owner."
     },
     {
       "id": "denframe/theme-sapphire",
@@ -1416,20 +1416,20 @@
       "archive_sha256": "f7968647c24f65e0b287cd66f54f9fb055e610fd72e2a687d8cf91b0995c21bb",
       "source_sha256": "436afd36c949c7af968a0f1fa439ee9e3f57f931db74504cf9621dbf6174ca92",
       "submitter_handle": "denframe",
-      "reviewer": null,
+      "reviewer": "atanasster",
       "reviewed_at": "2026-12-05",
       "statuses": {
         "identity": "pass",
         "structure": "pass",
         "security": "pass",
-        "design": "pending",
-        "content": "pending",
+        "design": "pass",
+        "content": "pass",
         "licence": "pass",
         "listening": "not-applicable",
-        "fluent": "pending"
+        "fluent": "pass"
       },
-      "verdict": "preview",
-      "notes": "Maintainer-authored look (rich themes, 5 December 2026): validated, rebuilt and contrast-checked by the tools, the whole palette gate with the picture scrim included. Design, content and the Bulgarian (fluent) reading await the owner."
+      "verdict": "approved",
+      "notes": "Owner review (atanasster, 5 December 2026, in chat) of the exact archive and its previews: approved. Identity, structure, security, design, content, licence and the copy, the Bulgarian included (fluent), pass; listening is not applicable (silent). Distribution unchanged. Earlier: Maintainer-authored look (rich themes, 5 December 2026): validated, rebuilt and contrast-checked by the tools, the whole palette gate with the picture scrim included. Design, content and the Bulgarian (fluent) reading await the owner."
     },
     {
       "id": "denframe/theme-cocoa",
@@ -1438,20 +1438,20 @@
       "archive_sha256": "c1b816841ee05a8ebe22a6e3a3e01a6acdb0055a52b567cf11f20110eb6d5b4f",
       "source_sha256": "46af6c1ef90e306404ef08e3760f060256e3c713c1564bc5c339c52c582686e8",
       "submitter_handle": "denframe",
-      "reviewer": null,
+      "reviewer": "atanasster",
       "reviewed_at": "2026-12-05",
       "statuses": {
         "identity": "pass",
         "structure": "pass",
         "security": "pass",
-        "design": "pending",
-        "content": "pending",
+        "design": "pass",
+        "content": "pass",
         "licence": "pass",
         "listening": "not-applicable",
-        "fluent": "pending"
+        "fluent": "pass"
       },
-      "verdict": "preview",
-      "notes": "Maintainer-authored look (rich themes, 5 December 2026): validated, rebuilt and contrast-checked by the tools, the whole palette gate with the picture scrim included. Design, content and the Bulgarian (fluent) reading await the owner."
+      "verdict": "approved",
+      "notes": "Owner review (atanasster, 5 December 2026, in chat) of the exact archive and its previews: approved. Identity, structure, security, design, content, licence and the copy, the Bulgarian included (fluent), pass; listening is not applicable (silent). Distribution unchanged. Earlier: Maintainer-authored look (rich themes, 5 December 2026): validated, rebuilt and contrast-checked by the tools, the whole palette gate with the picture scrim included. Design, content and the Bulgarian (fluent) reading await the owner."
     }
   ]
 }
